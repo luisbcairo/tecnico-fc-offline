@@ -1,0 +1,20 @@
+TÉCNICO FC - COMO INSTALAR COMO APP (GitHub Pages)
+
+1) Crie uma conta em github.com (grátis) e clique em New repository.
+   Nome sugerido: tecnico-fc  |  Public  |  Create repository.
+2) Em "uploading an existing file", arraste TODO o conteúdo desta pasta
+   (index.html, sw.js, manifest.webmanifest e a pasta icons) e clique em Commit changes.
+   (No celular: use o app/ site do GitHub no modo desktop, ou faça pelo computador.)
+3) Vá em Settings > Pages > Source: "Deploy from a branch" > Branch: main / (root) > Save.
+4) Aguarde 1-2 min. O endereço será: https://SEU-USUARIO.github.io/tecnico-fc/
+5) Abra o endereço no celular:
+   - iPhone/iPad: Safari > Compartilhar > "Adicionar à Tela de Início".
+   - Android: Chrome > menu ⋮ > "Instalar app" / "Adicionar à tela inicial".
+6) Abra o app uma vez com internet. Depois disso funciona offline.
+
+ATUALIZAÇÕES: troque o index.html no repositório e altere o texto V='tfc-v15-1'
+no sw.js (ex.: tfc-v15-2) para os aparelhos baixarem a versão nova.
+
+SAVES: ficam no aparelho, ligados ao endereço github.io. Faça backup em
+Clube > Exportar save de vez em quando. O save do artifact do Claude não
+aparece aqui: use Exportar lá e Importar aqui.
