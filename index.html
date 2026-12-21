@@ -203,7 +203,7 @@ const def=av('GOL','d',allD)*.25+av('ZAG','d',allD)*.38+av('LAT','d',allD)*.15+a
 const sm=sd.t&&sd.t.id===S.my&&S.staff&&S.staff.aux?1+.012*S.staff.aux:1,sb=sideBonus(sd.field),eb=sd.t&&sd.t.id===S.my?entB():0,ng=sd.field.some(p=>p.pos==='GOL')?0:6;return{att:(att+sb.a+eb)*sm,def:(def+sb.d-ng+eb)*sm,ovr:(att+def+sb.a+sb.d-ng+2*eb)/2*sm,sl}}
 const tpow=t=>sidePower({t,field:lineupPlayers(t),formation:t.formation,ment:t.ment,hurt:null});
 
-function circle(ids){const n=ids.length;let arr=[...ids];const rounds=[];for(let r=0;r<n-1;r++){const pr=[];for(let i=0;i<n/2;i++){let a=arr[i],b=arr[n-1-i];if((r+i)%2)[a,b]=[b,a];pr.push([a,b])}rounds.push(pr);arr=[arr[0],arr[n-1],...arr.slice(1,n-1)]}return rounds}
+function circle(ids){const n=ids.length;let arr=shuffle([...ids]);const rounds=[];for(let r=0;r<n-1;r++){const pr=[];for(let i=0;i<n/2;i++){let a=arr[i],b=arr[n-1-i];if((r+i)%2)[a,b]=[b,a];pr.push([a,b])}rounds.push(pr);arr=[arr[0],arr[n-1],...arr.slice(1,n-1)]}return rounds}
 function leagueFix(ids){const r=circle(ids);return r.concat(r.map(rr=>rr.map(([a,b])=>[b,a])))}
 function buildCal(){const c=[];if(S.prev){c.push({t:'U',r:0});if(S.prev.lib!=null&&S.prev.sul!=null)c.push({t:'R',r:0},{t:'R',r:1})}for(let r=0;r<9;r++)c.push({t:'E',r});
 const ex={};const add=(b,e)=>{(ex[b]=ex[b]||[]).push(e)};[1,4,8,12,16,20,24,28,31,34,37].forEach((b,i)=>add(b,{t:'C',r:i}));[1,3,5,7,9,11,15,16,19,20,24,25,29,32,36].forEach((b,i)=>add(b,{t:'K',r:i}));
